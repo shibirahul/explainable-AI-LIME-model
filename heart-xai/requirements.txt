@@ -1,0 +1,22 @@
+# Core
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# Modeling
+scikit-learn>=1.3
+joblib>=1.3
+
+# Explainability
+lime>=0.2.0.1
+
+# Data download (UCI-friendly)
+ucimlrepo>=0.0.7
+requests>=2.31
+
+# Visualization
+matplotlib>=3.7
+
+# Notebook support
+jupyter>=1.0
+ipykernel>=6.25
